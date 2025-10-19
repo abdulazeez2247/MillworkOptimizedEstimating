@@ -192,7 +192,7 @@ function App() {
               <div className="max-w-4xl mx-auto px-6 py-8">
                 <div className="flex justify-between items-center">
                   <span className="text-gray-600">© 2025 MOE</span>
-                  <a href="#" className="text-gray-600 hover:text-blue-600">
+                  <a href="/terms" className="text-gray-600 hover:text-blue-600">
                     Terms
                   </a>
                 </div>

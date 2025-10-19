@@ -242,7 +242,7 @@ const ChatInterface = ({ userPlan = "free", onUpgradeClick }) => {
       <footer className="border-t border-gray-200 px-6 py-4">
         <div className="flex justify-between items-center text-sm text-gray-500">
           <span>© 2025 MOE</span>
-          <a href="#" className="hover:text-blue-600">
+          <a href="/terms" className="hover:text-blue-600">
             Terms
           </a>
         </div>

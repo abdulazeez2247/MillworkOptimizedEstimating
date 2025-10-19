@@ -2,13 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
-
+/* Your custom styles below */
 @layer base {
   html, body, #root { height: 100%; }
   body { @apply bg-slate-50 text-slate-800 font-sans antialiased; }
   ::selection { @apply bg-brand-200 text-slate-900; }
 }
-
 
 @layer components {
   .container-page { @apply max-w-6xl mx-auto px-4; }
@@ -22,7 +21,6 @@
   .btn-outline { @apply bg-white hover:bg-slate-50 text-slate-700 border-slate-200; }
   .chip { @apply inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600; }
 }
-
 
 @layer utilities {
   .scroll-smooth { scroll-behavior: smooth; }
